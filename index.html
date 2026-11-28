@@ -1,0 +1,427 @@
+Copie este código inteiro para o arquivo **`index.html`** no GitHub e faça o commit das alterações:
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Criação de sites modernos e responsivos para pequenos negócios. Fale com Miguel Lucas pelo WhatsApp.">
+  <title>Miguel Lucas | Sites para pequenos negócios</title>
+
+  <style>
+    :root {
+      --fundo: #10110f;
+      --fundo-claro: #181a17;
+      --texto: #f5f3ed;
+      --suave: #b8b8ae;
+      --dourado: #d5b875;
+      --borda: rgba(213, 184, 117, 0.22);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--fundo);
+      color: var(--texto);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    nav {
+      min-height: 76px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .logo {
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .logo span,
+    .destaque {
+      color: var(--dourado);
+    }
+
+    .menu {
+      display: flex;
+      gap: 28px;
+      color: var(--suave);
+      font-size: 0.92rem;
+    }
+
+    .menu a:hover {
+      color: var(--dourado);
+    }
+
+    .botao {
+      display: inline-block;
+      padding: 13px 20px;
+      border: 1px solid var(--dourado);
+      border-radius: 5px;
+      color: #17150f;
+      background: var(--dourado);
+      font-weight: 700;
+      transition: 0.2s ease;
+    }
+
+    .botao:hover {
+      background: transparent;
+      color: var(--dourado);
+      transform: translateY(-2px);
+    }
+
+    .botao-secundario {
+      background: transparent;
+      color: var(--dourado);
+    }
+
+    .hero {
+      padding: 110px 0 100px;
+      background:
+        radial-gradient(ellipse at 80% 25%, rgba(213, 184, 117, 0.12), transparent 38%),
+        var(--fundo);
+    }
+
+    .etiqueta {
+      color: var(--dourado);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 780px;
+      margin: 18px 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.6rem, 7vw, 5.2rem);
+      font-weight: 400;
+      line-height: 1.08;
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin-bottom: 30px;
+      color: var(--suave);
+      font-size: 1.1rem;
+    }
+
+    .acoes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    section {
+      padding: 84px 0;
+    }
+
+    .titulo-secao {
+      max-width: 680px;
+      margin-bottom: 38px;
+    }
+
+    h2 {
+      margin: 10px 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 400;
+      line-height: 1.2;
+    }
+
+    .titulo-secao p,
+    .sobre p {
+      color: var(--suave);
+    }
+
+    .grade {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .cartao {
+      padding: 25px;
+      border: 1px solid var(--borda);
+      border-radius: 8px;
+      background: var(--fundo-claro);
+    }
+
+    .cartao .numero {
+      color: var(--dourado);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.7rem;
+    }
+
+    .cartao h3 {
+      margin: 13px 0 8px;
+      font-size: 1.15rem;
+    }
+
+    .cartao p {
+      color: var(--suave);
+      font-size: 0.95rem;
+    }
+
+    .sobre {
+      background: var(--fundo-claro);
+    }
+
+    .sobre-conteudo {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .sobre-bloco {
+      min-height: 260px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--borda);
+      border-radius: 8px;
+      background:
+        radial-gradient(circle, rgba(213, 184, 117, 0.18), transparent 65%),
+        #121310;
+      color: var(--dourado);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    .sobre p {
+      margin: 14px 0 22px;
+    }
+
+    .passos .cartao {
+      min-height: 190px;
+    }
+
+    .contato {
+      text-align: center;
+      background:
+        radial-gradient(ellipse at center, rgba(213, 184, 117, 0.12), transparent 65%),
+        var(--fundo);
+    }
+
+    .contato p {
+      margin: 12px 0 26px;
+      color: var(--suave);
+    }
+
+    footer {
+      padding: 24px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--suave);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+
+    @media (max-width: 760px) {
+      nav {
+        padding: 18px 0;
+        flex-wrap: wrap;
+      }
+
+      .menu {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 0.82rem;
+      }
+
+      nav > .botao {
+        padding: 10px 13px;
+        font-size: 0.85rem;
+      }
+
+      .hero {
+        padding: 76px 0;
+      }
+
+      section {
+        padding: 64px 0;
+      }
+
+      .grade,
+      .sobre-conteudo {
+        grid-template-columns: 1fr;
+      }
+
+      .sobre-conteudo {
+        gap: 28px;
+      }
+
+      .sobre-bloco {
+        min-height: 190px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav class="container" aria-label="Navegação principal">
+      <a class="logo" href="#inicio">MIGUEL <span>LUCAS</span></a>
+
+      <div class="menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#processo">Como funciona</a>
+        <a href="#contato">Contato</a>
+      </div>
+
+      <a class="botao" href="https://wa.me/5589994682271" target="_blank" rel="noopener">
+        Vamos conversar
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <span class="etiqueta">Presença digital com propósito</span>
+        <h1>Seu negócio merece um site <span class="destaque">à altura.</span></h1>
+        <p>
+          Crio sites modernos e adaptados para celular que ajudam pequenos
+          negócios a se apresentarem melhor e serem encontrados na internet.
+        </p>
+        <div class="acoes">
+          <a class="botao" href="https://wa.me/5589994682271?text=Ol%C3%A1%2C%20Miguel!%20Quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener">
+            Fale comigo pelo WhatsApp
+          </a>
+          <a class="botao botao-secundario" href="#servicos">Conheça os serviços</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <div class="container">
+        <div class="titulo-secao">
+          <span class="etiqueta">O que eu faço</span>
+          <h2>Soluções digitais para o seu negócio crescer.</h2>
+          <p>Um site bem apresentado facilita o contato e mostra aos clientes o que você oferece.</p>
+        </div>
+
+        <div class="grade">
+          <article class="cartao">
+            <span class="numero">01</span>
+            <h3>Criação de sites</h3>
+            <p>Um site feito para apresentar sua empresa, seus serviços e as informações que seus clientes precisam.</p>
+          </article>
+
+          <article class="cartao">
+            <span class="numero">02</span>
+            <h3>Páginas de divulgação</h3>
+            <p>Uma página objetiva para divulgar um serviço, produto ou promoção e facilitar o contato.</p>
+          </article>
+
+          <article class="cartao">
+            <span class="numero">03</span>
+            <h3>Experiência para celular</h3>
+            <p>Layouts responsivos, organizados para funcionar bem em celulares, tablets e computadores.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <div class="container sobre-conteudo">
+        <div class="sobre-bloco" aria-label="Miguel Lucas, criação de sites">
+          Miguel Lucas
+        </div>
+        <div>
+          <span class="etiqueta">Quem sou</span>
+          <h2>Olá, sou <span class="destaque">Miguel Lucas.</span></h2>
+          <p>
+            Ajudo pequenos negócios a terem uma presença profissional na internet
+            com sites claros, modernos e pensados para apresentar bem cada serviço.
+          </p>
+          <a class="botao botao-secundario" href="https://wa.me/5589994682271?text=Ol%C3%A1%2C%20Miguel!%20Gostaria%20de%20saber%20mais%20sobre%20seu%20trabalho." target="_blank" rel="noopener">
+            Converse comigo
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="passos" id="processo">
+      <div class="container">
+        <div class="titulo-secao">
+          <span class="etiqueta">Como funciona</span>
+          <h2>Do primeiro contato ao site no ar.</h2>
+        </div>
+
+        <div class="grade">
+          <article class="cartao">
+            <span class="numero">01</span>
+            <h3>Conversamos</h3>
+            <p>Você me conta sobre seu negócio, seus objetivos e o que precisa no site.</p>
+          </article>
+
+          <article class="cartao">
+            <span class="numero">02</span>
+            <h3>Eu preparo o projeto</h3>
+            <p>Organizo as informações e monto uma página alinhada com a identidade do seu negócio.</p>
+          </article>
+
+          <article class="cartao">
+            <span class="numero">03</span>
+            <h3>Publicamos</h3>
+            <p>Depois dos ajustes, seu site fica pronto para ser compartilhado com seus clientes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contato" id="contato">
+      <div class="container">
+        <span class="etiqueta">Vamos começar?</span>
+        <h2>Conte-me sobre o seu projeto.</h2>
+        <p>Fale diretamente comigo pelo WhatsApp: <strong>+55 89 99468-2271</strong></p>
+        <a class="botao" href="https://wa.me/5589994682271?text=Ol%C3%A1%2C%20Miguel!%20Quero%20conversar%20sobre%20a%20cria%C3%A7%C3%A3o%20de%20um%20site." target="_blank" rel="noopener">
+          Chamar no WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="ano"></span> Miguel Lucas · Criação de sites para pequenos negócios
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+```
